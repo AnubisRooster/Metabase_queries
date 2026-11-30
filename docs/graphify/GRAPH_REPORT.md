@@ -1,4 +1,4 @@
-# Graph Report - Metabase_queries  (2026-11-23)
+# Graph Report - Metabase_queries  (2026-11-30)
 
 ## Corpus Check
 - Corpus is ~12,879 words - fits in a single context window. You may not need a graph.
